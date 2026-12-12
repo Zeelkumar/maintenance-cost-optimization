@@ -180,3 +180,19 @@ python -m streamlit run app.py
 
 [Launch Interactive Dashboard](https://zeelkumar-maintenance-optimization.streamlit.app)
 
+### Maintenance Cost Optimization
+
+Interactive Monte Carlo simulation comparing cooling
+fan replacement strategies and maintenance costs.
+
+**Highlights:**
+- 1,000 Monte Carlo simulation iterations
+- 47.60% simulated total cost reduction
+- $11,640.75 average simulated cost savings
+- Interactive what-if scenario analysis
+- Downloadable simulation results
+
+**Tools:** Python, NumPy, Pandas, Streamlit, Plotly
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/maintenance-cost-optimization)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit)](https://zeelkumar-maintenance-optimization.streamlit.app)
