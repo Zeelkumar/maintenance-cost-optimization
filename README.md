@@ -176,3 +176,7 @@ python -m streamlit run app.py
 ### Recommendations
 ![Recommendations](images/dashboard-recommendations.png)
 
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://zeelkumar-maintenance-optimization.streamlit.app)
+
+[Launch Interactive Dashboard](https://zeelkumar-maintenance-optimization.streamlit.app)
+
