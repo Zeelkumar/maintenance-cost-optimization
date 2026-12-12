@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.docx
+*.pdf
+*.pptx
+*.zip
+data/
